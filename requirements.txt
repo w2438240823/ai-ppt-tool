@@ -1,0 +1,24 @@
+python-pptx
+pyyaml
+requests
+opencv-python-headless>=4.8.0
+Pillow>=9.0.0
+numpy>=1.24.0
+comtypes>=1.1.0; platform_system == "Windows"
+
+# PDF解析工具（可选，按需安装）
+PyPDF2>=3.0.0
+pdfplumber>=0.9.0
+
+# 文生图功能（可选）
+openai>=1.0.0  # DALL-E
+# 如果使用Stable Diffusion本地部署，不需要额外Python包（通过API调用）
+
+# 增强评估系统
+scikit-learn>=1.3.0  # 用于质量评分模型
+
+# Web API服务（可选）
+fastapi>=0.100.0
+uvicorn>=0.23.0
+python-multipart>=0.0.6
+
